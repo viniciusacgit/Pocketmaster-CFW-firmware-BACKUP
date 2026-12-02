@@ -1,0 +1,6 @@
+Para usar:
+    rodar um servidor http na pasta SonicMaster_CFW\app
+        python -m http.server 8000
+
+    acessar a url
+        http://localhost:8000/index.html?nosw=1
